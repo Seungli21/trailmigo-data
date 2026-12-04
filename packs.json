@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "utah",
+      "name": "Utah",
+      "url": "https://github.com/Seungli21/trailmigo-data/releases/download/packs/utah.db.gz",
+      "bytes": 3108301,
+      "db_bytes": 8134656,
+      "sha256": "697749504f1cf977338cef3e82f0fe5c2900408b35d3f3079290a5341ecc7ffe",
+      "built": "2026-11-03 17:18",
+      "trails": 5052,
+      "bbox": [
+        36.8716,
+        -114.0376,
+        42.0272,
+        -109.0112
+      ],
+      "schema": 1
+    },
+    {
+      "id": "socal",
+      "name": "Southern California",
+      "url": "https://github.com/Seungli21/trailmigo-data/releases/download/packs/socal.db.gz",
+      "bytes": 2881324,
+      "db_bytes": 6795264,
+      "sha256": "c6dba41c71ea49f82780abd23c5d34f2a80ab9765f9f09bc147fcf9cc5349431",
+      "built": "2026-12-04 07:23",
+      "trails": 5365,
+      "bbox": [
+        32.5347,
+        -121.3457,
+        35.8228,
+        -114.1664
+      ],
+      "schema": 1
+    },
+    {
+      "id": "norcal",
+      "name": "Northern California & Sierra Nevada",
+      "url": "https://github.com/Seungli21/trailmigo-data/releases/download/packs/norcal.db.gz",
+      "bytes": 5763932,
+      "db_bytes": 13762560,
+      "sha256": "4b2efa45f9fbf40e4b89b77eefbb6cc868b3accbb14a5382e799f00e6f260d37",
+      "built": "2026-12-04 07:23",
+      "trails": 9874,
+      "bbox": [
+        35.6998,
+        -124.3646,
+        42.0437,
+        -115.9396
+      ],
+      "schema": 1
+    },
+    {
+      "id": "nevada",
+      "name": "Nevada",
+      "url": "https://github.com/Seungli21/trailmigo-data/releases/download/packs/nevada.db.gz",
+      "bytes": 857072,
+      "db_bytes": 2240512,
+      "sha256": "bbfbcea3412bc519e18455cf06bf044a457624d53b7385b1dcf25860dfdfa87d",
+      "built": "2026-12-04 07:23",
+      "trails": 1484,
+      "bbox": [
+        35.0749,
+        -120.0374,
+        41.9966,
+        -114.0529
+      ],
+      "schema": 1
+    },
+    {
+      "id": "arizona",
+      "name": "Arizona",
+      "url": "https://github.com/Seungli21/trailmigo-data/releases/download/packs/arizona.db.gz",
+      "bytes": 2790909,
+      "db_bytes": 7213056,
+      "sha256": "fd2357e0d0b02eef8740bd44a7aa2a1516a4e38eebc828ccb2cbc79ad36c7ad7",
+      "built": "2026-12-04 07:23",
+      "trails": 4515,
+      "bbox": [
+        31.3336,
+        -114.7688,
+        37.0806,
+        -108.9742
+      ],
+      "schema": 1
+    },
+    {
+      "id": "new-mexico",
+      "name": "New Mexico",
+      "url": "https://github.com/Seungli21/trailmigo-data/releases/download/packs/new-mexico.db.gz",
+      "bytes": 2393085,
+      "db_bytes": 6516736,
+      "sha256": "4fd2a22c4a19c463af053b0df767427d04d55ca0da0b8c873fd67788dd041473",
+      "built": "2026-12-04 07:23",
+      "trails": 3672,
+      "bbox": [
+        31.3831,
+        -109.0829,
+        37.018,
+        -103.0488
+      ],
+      "schema": 1
+    },
+    {
+      "id": "colorado",
+      "name": "Colorado",
+      "url": "https://github.com/Seungli21/trailmigo-data/releases/download/packs/colorado.db.gz",
+      "bytes": 4750201,
+      "db_bytes": 12185600,
+      "sha256": "66c67bc273d3ea254918343c3a85bcf7c1974d4857461081e48047bc9c76b669",
+      "built": "2026-12-04 07:23",
+      "trails": 8063,
+      "bbox": [
+        36.9824,
+        -109.1411,
+        41.0144,
+        -102.5043
+      ],
+      "schema": 1
+    },
+    {
+      "id": "oregon",
+      "name": "Oregon",
+      "url": "https://github.com/Seungli21/trailmigo-data/releases/download/packs/oregon.db.gz",
+      "bytes": 2896155,
+      "db_bytes": 7340032,
+      "sha256": "5b118608cc5c0771a0c06889e6651afaa7698bdd689eac2a6deb2f3964a2f925",
+      "built": "2026-12-04 07:23",
+      "trails": 4335,
+      "bbox": [
+        41.9676,
+        -124.5602,
+        46.2093,
+        -116.4414
+      ],
+      "schema": 1
+    },
+    {
+      "id": "washington",
+      "name": "Washington",
+      "url": "https://github.com/Seungli21/trailmigo-data/releases/download/packs/washington.db.gz",
+      "bytes": 4265900,
+      "db_bytes": 10248192,
+      "sha256": "4b32c1772bf8e3b47f3d7a07d950d15e931009d1a20d3cf3618d74c73d961c78",
+      "built": "2026-12-04 07:23",
+      "trails": 6979,
+      "bbox": [
+        45.5455,
+        -124.7333,
+        49.0445,
+        -116.9307
+      ],
+      "schema": 1
+    }
+  ]
+}
